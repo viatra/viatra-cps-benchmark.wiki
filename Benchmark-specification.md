@@ -39,6 +39,8 @@ The following is an example of the JSON format for defining benchmark configurat
 * All elements are currently mandatory!
 * For the possible String values, see the corresponding Enums in the code.
 
+The available configurations are found in `data.json` files in the [scripts/configs/_config_](https://github.com/viatra/viatra-cps-benchmark/tree/master/scripts/configs) folders.
+
 ```json
 {
   "benchmark": [
