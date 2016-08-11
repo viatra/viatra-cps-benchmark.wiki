@@ -8,15 +8,11 @@ The CPS benchmark compares the performance of different **tools** when executing
 
 ### Transformation types
 
-Transformation | Description
-----|----
- | 
+See the [TransformationTypes](https://git.eclipse.org/c/viatra/org.eclipse.viatra.examples.git/tree/cps/tests/org.eclipse.viatra.examples.cps.xform.m2m.tests/src/org/eclipse/viatra/examples/cps/xform/m2m/tests/wrappers/TransformationType.java) enum for an up-to-date list and (this wiki page)[https://github.com/viatra/viatra-docs/blob/master/cps/Alternative-transformation-methods.adoc] for additional details.
 
 ### Generator types
 
-Generator | Description
-----|----
- | 
+See the [GeneratorTypes](https://git.eclipse.org/c/viatra/org.eclipse.viatra.examples.git/tree/cps/tests/org.eclipse.viatra.examples.cps.xform.m2m.tests/src/org/eclipse/viatra/examples/cps/xform/m2m/tests/wrappers/TransformationType.java) enum for an up-to-date list.
 
 ### Query tools
 
