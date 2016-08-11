@@ -6,11 +6,23 @@ The CPS benchmark compares the performance of different **tools** when executing
 
 ## Tools
 
+### Transformation types
 
-
-Tool | Description
+Transformation | Description
 ----|----
- | as
+ | 
+
+### Generator types
+
+Generator | Description
+----|----
+ | 
+
+### Query tools
+
+Query tool | Description
+----|----
+ | 
 
 ## Scenarios
 
@@ -94,14 +106,41 @@ Sequence [
 
 ## Phases
 
-### Generic call context
-
-### Case-specific implementations
-
-Tool | Modify | Multiply | Persist | Read 
----|---|---|---|---
+Phase | Description
+----|----
+[EMFResourceInitialization](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/EMFResourceInitializationPhase.xtend) | 
+[Generation](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/GenerationPhase.xtend)| 
+[Initialization](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/InitializationPhase.xtend) | 
+[M2MTransformation](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/M2MTransformationPhase.xtend)| 
+[M2TTransformation](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/M2TTransformationPhase.xtend)| 
+[Modification](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/ModificationnPhase.xtend)| 
+[ChangeMonitorInitialization](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/ChangeMonitorInitializationPhase.xtend)| 
+[M2TDeltaTransformation](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/M2TDeltaTransformationPhase.xtend) | 
+[QueryInitialization](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/QueryInitializationPhase.xtend) |
+[Query](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/QueryPhase.xtend) | 
 
 ## Cases
+
+Case | Description
+--- | ---
+[AdvancedClientServer](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/AdvancedClientServerCase.xtend) | 
+[ClientServer](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/ClientServerCase.xtend) | 
+[LowSynch](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/LowSynchCase.xtend) | 
+[PublishSubscribe](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/PublishSubscribeCase.xtend) | 
+[SimpleScaling](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/SimpleScalingCase.xtend) | 
+[StatisticBased](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/StatisticBasedCase.xtend) | 
+
+
+### Case-specific phase implementations
+
+Case | Generate | Modify
+---|---|---
+[AdvancedClientServer](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/AdvancedClientServerCase.xtend) | | 
+[ClientServer](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/ClientServerCase.xtend) | | 
+[LowSynch](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/LowSynchCase.xtend) | | 
+[PublishSubscribe](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/PublishSubscribeCase.xtend) | | 
+[SimpleScaling](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/SimpleScalingCase.xtend) | | 
+[StatisticBased](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/cases/StatisticBasedCase.xtend) | | 
 
 ## Benchmark configuration file
 
