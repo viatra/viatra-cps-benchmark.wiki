@@ -16,9 +16,81 @@ Tool | Description
 
 ### Toolchain
 
+This scenario measures the performance of a model-driven application toolchain where an input CPS model is first transformed into a deployment model (model-to-model transformation), then a code generator is executed to output the final source code of the CPS system. After an initial execution, the input model is modified and the toolchain is executed again. This modification and execution loop is executed multiple times.
+
+The scenario has two versions:
+* Batch: if the M2M transformation always re-creates the complete output model, then the code generator will also have to be executed on the whole deployment model. In this version, a change monitor that watches the state of the output model would decrease the performance of the transformation.
+* Incremental: if the M2M transformation is change aware and only modifies the output model as needed, the code generator can also be executed on the changed parts of the output model. In this version, a change monitor is initialized after the first execution and is used in subsequent code generation phases to update the source code.
+
+#### Toolchain Batch scenario
+
+```
+Sequence [
+  EMFResourceInitialization
+  Generation
+  Initialization
+  M2MTransformation
+  M2TTransformation
+  Iteration (5 times) [
+    Modification
+    M2MTransformation (distinguished in results from the first run by adding a postfix)
+    M2TTransformation (distinguished in results from the first run by adding a postfix)
+  ]
+]
+```
+
+#### Toolchain Incremental scenario
+
+```
+Sequence [
+  EMFResourceInitialization
+  Generation
+  Initialization
+  M2MTransformation
+  M2TTransformation
+  ChangeMonitorInitialization
+  Iteration (5 times) [
+    Modification
+    M2MTransformation (distinguished in results from the first run by adding a postfix)
+    M2TDeltaTransformation
+  ]
+]
+```
+
 ### M2M only
 
+This scenario is used for comparing the performance of only the model-to-model transformation variants. As before, model modifications are performed to measure the incremental performance as well.
+
+```
+Sequence [
+  EMFResourceInitialization
+  Generation
+  Initialization
+  M2MTransformation
+  Iteration (5 times) [
+    Modification
+    M2MTransformation (distinguished in results from the first run by adding a postfix)
+  ]
+]
+```
+
 ### Query
+
+The CPS benchmark setup can also be used without executing any transformations to measure the raw query evaluation performance of different tools.
+In this scenario, a given query (or set of queries) is evaluated on the input model and this evaluation is re-executed after each model modification.
+
+```
+Sequence [
+  EMFResourceInitialization
+  Generation
+  QueryInitialization
+  Query
+  Iteration (5 times) [
+    Modification
+    Query (distinguished in results from the first run by adding a postfix)
+  ]
+]
+```
 
 ## Phases
 
