@@ -14,11 +14,6 @@ See the [TransformationTypes](https://git.eclipse.org/c/viatra/org.eclipse.viatr
 
 See the [GeneratorTypes](https://git.eclipse.org/c/viatra/org.eclipse.viatra.examples.git/tree/cps/tests/org.eclipse.viatra.examples.cps.xform.m2m.tests/src/org/eclipse/viatra/examples/cps/xform/m2m/tests/wrappers/TransformationType.java) enum for an up-to-date list.
 
-### Query tools
-
-Query tool | Description
-----|----
- | 
 
 ## Scenarios
 
@@ -82,24 +77,6 @@ Sequence [
 ]
 ```
 
-### Query
-
-The CPS benchmark setup can also be used without executing any transformations to measure the raw query evaluation performance of different tools.
-In this scenario, a given query (or set of queries) is evaluated on the input model and this evaluation is re-executed after each model modification.
-
-```
-Sequence [
-  EMFResourceInitialization
-  Generation
-  QueryInitialization
-  Query
-  Iteration (5 times) [
-    Modification
-    Query (distinguished in results from the first run by adding a postfix)
-  ]
-]
-```
-
 ## Phases
 
 Phase | Description
@@ -112,8 +89,6 @@ Phase | Description
 [Modification](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/ModificationnPhase.xtend)| 
 [ChangeMonitorInitialization](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/ChangeMonitorInitializationPhase.xtend)| 
 [M2TDeltaTransformation](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/M2TDeltaTransformationPhase.xtend) | 
-[QueryInitialization](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/QueryInitializationPhase.xtend) |
-[Query](https://github.com/viatra/viatra-cps-benchmark/blob/master/tests/com.incquerylabs.examples.cps.performance.tests/src/com/incquerylabs/examples/cps/performance/tests/config/phases/QueryPhase.xtend) | 
 
 ## Cases
 
