@@ -9,9 +9,9 @@
 
 #### M2T transformation:
 * Go to [[evaluation|Performance-evaluation#m2t-transformation-performance]] section
-* Raw results [CodeGenerator_ClientServer.xlsx](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/CodeGenerator_PublishSubscribe.xlsx)
+* Raw results [CodeGenerator_ClientServer.xlsx](../blob/master/tests/com.incquerylabs.examples.cps.performance.tests/results/archive/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/CodeGenerator_PublishSubscribe.xlsx)
 
-##### You can also find the results in CSV format [here](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/).
+##### You can also find the results in CSV format [here](../blob/master/tests/com.incquerylabs.examples.cps.performance.tests/results/archive/).
 
 ***
 
@@ -111,7 +111,7 @@ The memory usage is measured:
 
 ### Results
 
-The results from the Client-Server scenario with 5 M2M transformation alternatives with model scales between 1 and 4096 are included in this section. The results for Publish-Subscribe are available in raw form in the [repository](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/).
+The results from the Client-Server scenario with 5 M2M transformation alternatives with model scales between 1 and 4096 are included in this section. The results for Publish-Subscribe are available in raw form in the [repository](../blob/master/tests/com.incquerylabs.examples.cps.performance.tests/results/archive/).
 
 #### Model size
 
@@ -132,8 +132,8 @@ The runtime of the transformations is measured twice, the first graph in [[Figur
 ###### _Figure 2. Runtime of 1st M2M transformation for Client-Server scenario_
 
 We used time limits in the performance tests, 100 seconds for the smallest scales (1-8), 300 seconds for 16, 10 minutes for larger scales (32-4096).
-* As the graph shows both the [[simple and optimized Xtend batch|Simple-and-optimized-Xtend-batch-M2M-transformation]] transformations hit this limit for models above scale 128, while they are only faster than the other variants on the smallest models. 
-* The [[Xtend and EMF-IncQuery batch|Simple-Xtend-and-IncQuery-M2M-transformation]] variant is the fastest on large models, while the [[explicit traceability|Explicity-traceability-M2M-transformation]] and [[query result bookmarking|Query-result-traceability-M2M-transformation]] variants go head-to-head with one order of magnitude slower.
+* As the graph shows both the [simple and optimized Xtend batch](https://github.com/viatra/viatra-docs/blob/master/cps/Simple-and-optimized-Xtend-batch-M2M-transformation.adoc) transformations hit this limit for models above scale 128, while they are only faster than the other variants on the smallest models. 
+* The [Xtend and VIATRA Query batch](https://github.com/viatra/viatra-docs/blob/master/cps/Simple-Xtend-and-Query-M2M-transformation.adoc) variant is the fastest on large models, while the [explicit traceability](https://github.com/viatra/viatra-docs/blob/master/cps/Explicit-traceability-M2M-transformation.adoc) and [query result bookmarking](https://github.com/viatra/viatra-docs/blob/master/cps/Query-result-traceability-M2M-transformation.adoc) variants go head-to-head with one order of magnitude slower.
 
 ![Runtime of modification and 2nd M2M transformation for Client-Server scenario](images/performance/clientserver-m2m-time-modify-2ndxform.png)
 
@@ -161,7 +161,7 @@ The results presented in this section can be used as an initial evaluation of se
 
 ## M2T Transformation performance
 
-For the [[code generation|Code-Generator-(Distributed-realization,-Xtend-templates)]], we used the deployment models created for Client-Server scenario by the M2M transformation. We measured the resulting code size (in number of characters), the runtime of the code generation for the complete model and the memory usage after the code generation has finished. Note that these results show only the results for generating the complete model, while incremental synchronization of source code is not yet evaluated. Additionally, file handling is not included, only the generation of source code as string.
+For the [code generation](https://github.com/viatra/viatra-docs/blob/master/cps/Code-Generator-Distributed-realization-Xtend-templates.adoc), we used the deployment models created for Client-Server scenario by the M2M transformation. We measured the resulting code size (in number of characters), the runtime of the code generation for the complete model and the memory usage after the code generation has finished. Note that these results show only the results for generating the complete model, while incremental synchronization of source code is not yet evaluated. Additionally, file handling is not included, only the generation of source code as string.
 
 ### Results
 
