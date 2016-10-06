@@ -5,19 +5,19 @@
 
 #### M2M transformations
 * Go to [[evaluation|Performance-evaluation#m2m-transformation-performance]] section
-* Raw results: [XForm_CS_PS_Performance.xlsx](../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/XForm_CS_PS_Performance.xlsx)
+* Raw results: [XForm_CS_PS_Performance.xlsx](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/XForm_CS_PS_Performance.xlsx)
 
 #### M2T transformation:
 * Go to [[evaluation|Performance-evaluation#m2t-transformation-performance]] section
-* Raw results [CodeGenerator_ClientServer.xlsx](../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/CodeGenerator_PublishSubscribe.xlsx)
+* Raw results [CodeGenerator_ClientServer.xlsx](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/CodeGenerator_PublishSubscribe.xlsx)
 
-##### You can also find the results in CSV format [here](../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/).
+##### You can also find the results in CSV format [here](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/).
 
 ***
 
 ## Scenario based performance evaluation
 
-Scenarios describe the structure of the input CPS model using a set of constraints and the model generator can be executed to create models with the appropriate size. These input models are then used to evaluate the performance of the [[alternative transformation implementations|Alternative-transformation-methods]].
+Scenarios describe the structure of the input CPS model using a set of constraints and the model generator can be executed to create models with the appropriate size. These input models are then used to evaluate the performance of the [alternative transformation implementations](https://github.com/viatra/viatra-docs/blob/master/cps/Alternative-transformation-methods.adoc).
 
 ### Client-Server Scenario
 
@@ -39,7 +39,7 @@ This scenario generates multiple host types each with multiple instances that ar
 
 ## Generator performance
 
-The performance of the [[Generator|Model-Generator]] can be tested with predefined scenarios. Scenarios define scalable `ICPSConstraints`. The output of the generator is depending on the input of the scenario (scale).
+The performance of the [Generator](https://github.com/viatra/viatra-docs/blob/master/cps/Model-Generator.adoc) can be tested with predefined scenarios. Scenarios define scalable `ICPSConstraints`. The output of the generator is depending on the input of the scenario (scale).
 
 ### Client-Server Scenario
 
@@ -100,24 +100,24 @@ The performance of the [[Generator|Model-Generator]] can be tested with predefin
 
 ## M2M Transformation performance
 
-For the [[transformation alternatives|Alternative-transformation-methods]] we measure the runtime and memory usage of each implementation with the Client-Server and Publish-Subscribe scenarios.
+For the [transformation alternatives](https://github.com/viatra/viatra-docs/blob/master/cps/Alternative-transformation-methods.adoc) we measure the runtime and memory usage of each implementation with the Client-Server and Publish-Subscribe scenarios.
 
 The runtime is measured for the first transformation (with the model already loaded into EMF) and the aggregated time of adding a new allocated client (subscriber) application instance and re-transformation.
 
 The memory usage is measured:
 * after generation (where only the model is loaded)
-* after initialization of the transformation (where the EMF-IncQuery engine is already initialized for the needed patterns where used)
+* after initialization of the transformation (where the VIATRA Query engine is already initialized for the needed patterns where used)
 * after execution of the transformation
 
 ### Results
 
-The results from the Client-Server scenario with 5 M2M transformation alternatives with model scales between 1 and 4096 are included in this section. The results for Publish-Subscribe are available in raw form in the [repository](../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/).
+The results from the Client-Server scenario with 5 M2M transformation alternatives with model scales between 1 and 4096 are included in this section. The results for Publish-Subscribe are available in raw form in the [repository](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/).
 
 #### Model size
 
 The total size of the models for the different scales are visualized in [[Figure 1|Performance-evaluation#figure-1-model-size-for-client-server-scenario]]. The number of objects and references are measured after the execution of the transformation and include all three models (CPS, deployment and traceability). Note that both axes of the graph use logarithmic scale (power 2).
 
-![Model size for Client-Server scenario](images/performance/clientserver-m2m-modelsize.png)
+![Model size for Client-Server scenario](../images/performance/clientserver-m2m-modelsize.png)
 
 ###### _Figure 1. Model size for Client-Server scenario_
 
@@ -127,7 +127,7 @@ The number of objects reaches 1.4 million, while the number of references is mor
 
 The runtime of the transformations is measured twice, the first graph in [[Figure 2|Performance-evaluation#figure-2-runtime-of-1st-m2m-transformation-for-client-server-scenario]] shows the time required to execute the transformation for the first time, where the CPS model is already generated, but the deployment and traceability models are empty. The second graph in [[Figure 3|Performance-evaluation#figure-3-runtime-of-modification-and-2nd-m2m-transformation-for-client-server-scenario]] shows the time required to modify the CPS model by adding a client application instance and allocate it to a client host instance then executing the transformation again. Note that both axes of the graphs use logarithmic scale (power 2).
 
-![Runtime of 1st M2M transformation for Client-Server scenario](images/performance/clientserver-m2m-time-1stxform.png)
+![Runtime of 1st M2M transformation for Client-Server scenario](../images/performance/clientserver-m2m-time-1stxform.png)
 
 ###### _Figure 2. Runtime of 1st M2M transformation for Client-Server scenario_
 
@@ -135,7 +135,7 @@ We used time limits in the performance tests, 100 seconds for the smallest scale
 * As the graph shows both the [[simple and optimized Xtend batch|Simple-and-optimized-Xtend-batch-M2M-transformation]] transformations hit this limit for models above scale 128, while they are only faster than the other variants on the smallest models. 
 * The [[Xtend and EMF-IncQuery batch|Simple-Xtend-and-IncQuery-M2M-transformation]] variant is the fastest on large models, while the [[explicit traceability|Explicity-traceability-M2M-transformation]] and [[query result bookmarking|Query-result-traceability-M2M-transformation]] variants go head-to-head with one order of magnitude slower.
 
-![Runtime of modification and 2nd M2M transformation for Client-Server scenario](images/performance/clientserver-m2m-time-modify-2ndxform.png)
+![Runtime of modification and 2nd M2M transformation for Client-Server scenario](../images/performance/clientserver-m2m-time-modify-2ndxform.png)
 
 ###### _Figure 3. Runtime of modification and 2nd M2M transformation for Client-Server scenario_
 
@@ -147,7 +147,7 @@ The time spent on the modification and re-transformation clearly shows the advan
 
 The steady-state memory usage after the execution of the transformation is shown in [[Figure 4|Performance-evaluation#figure-4-memory-after-transformation-for-client-server-scenario]]. The measured value is the total used heap space of the JVM, after 5 manually triggered garbage collections and 1 second sleep. This method is used to ensure that all temporary objects are collected. Note that both axes of the graphs use logarithmic scale (power 2).
 
-![Memory after transformation for Client-Server scenario](images/performance/clientserver-m2m-memory.png)
+![Memory after transformation for Client-Server scenario](../images/performance/clientserver-m2m-memory.png)
 
 ###### _Figure 4. Memory after transformation for Client-Server scenario_
 
@@ -171,7 +171,7 @@ We have measured the performance of the code generation for the deployment model
 
 The total size of the source code for the different scales are visualized in [[Figure 5|Performance-evaluation#figure-5-code-size-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2) and the number of characters is shown in thousands.
 
-![Code size for Client-Server scenario](images/performance/clientserver-m2t-codesize.png)
+![Code size for Client-Server scenario](../images/performance/clientserver-m2t-codesize.png)
  
 ###### _Figure 5. Code size for Client-Server scenario_
 
@@ -181,7 +181,7 @@ The graph shows that the size of the generated code also increases linearly, sim
 
 The runtime of the code generation for the different model scales is shown in [[Figure 6|Performance-evaluation#figure-6-code-generation-runtime-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2).
 
-![Code generation runtime for Client-Server scenario](images/performance/clientserver-m2t-time.png)
+![Code generation runtime for Client-Server scenario](../images/performance/clientserver-m2t-time.png)
 
 ###### _Figure 6. Code generation runtime for Client-Server scenario_
 
@@ -191,7 +191,7 @@ Since there is only one implementation, there is no real comparison to make yet.
 
 The steady-state memory usage after the execution of the code generation is shown in [[Figure 7|Performance-evaluation#figure-7-memory-after-code-generation-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2).
 
-![Memory after code generation for Client-Server scenario](images/performance/clientserver-m2t-memory.png)
+![Memory after code generation for Client-Server scenario](../images/performance/clientserver-m2t-memory.png)
 
 ###### _Figure 7. Memory after code generation for Client-Server scenario_
 
