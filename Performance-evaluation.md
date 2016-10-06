@@ -127,7 +127,7 @@ The number of objects reaches 1.4 million, while the number of references is mor
 
 The runtime of the transformations is measured twice, the first graph in [[Figure 2|Performance-evaluation#figure-2-runtime-of-1st-m2m-transformation-for-client-server-scenario]] shows the time required to execute the transformation for the first time, where the CPS model is already generated, but the deployment and traceability models are empty. The second graph in [[Figure 3|Performance-evaluation#figure-3-runtime-of-modification-and-2nd-m2m-transformation-for-client-server-scenario]] shows the time required to modify the CPS model by adding a client application instance and allocate it to a client host instance then executing the transformation again. Note that both axes of the graphs use logarithmic scale (power 2).
 
-![Runtime of 1st M2M transformation for Client-Server scenario](../images/performance/clientserver-m2m-time-1stxform.png)
+![Runtime of 1st M2M transformation for Client-Server scenario](images/performance/clientserver-m2m-time-1stxform.png)
 
 ###### _Figure 2. Runtime of 1st M2M transformation for Client-Server scenario_
 
@@ -135,7 +135,7 @@ We used time limits in the performance tests, 100 seconds for the smallest scale
 * As the graph shows both the [[simple and optimized Xtend batch|Simple-and-optimized-Xtend-batch-M2M-transformation]] transformations hit this limit for models above scale 128, while they are only faster than the other variants on the smallest models. 
 * The [[Xtend and EMF-IncQuery batch|Simple-Xtend-and-IncQuery-M2M-transformation]] variant is the fastest on large models, while the [[explicit traceability|Explicity-traceability-M2M-transformation]] and [[query result bookmarking|Query-result-traceability-M2M-transformation]] variants go head-to-head with one order of magnitude slower.
 
-![Runtime of modification and 2nd M2M transformation for Client-Server scenario](../images/performance/clientserver-m2m-time-modify-2ndxform.png)
+![Runtime of modification and 2nd M2M transformation for Client-Server scenario](images/performance/clientserver-m2m-time-modify-2ndxform.png)
 
 ###### _Figure 3. Runtime of modification and 2nd M2M transformation for Client-Server scenario_
 
@@ -147,7 +147,7 @@ The time spent on the modification and re-transformation clearly shows the advan
 
 The steady-state memory usage after the execution of the transformation is shown in [[Figure 4|Performance-evaluation#figure-4-memory-after-transformation-for-client-server-scenario]]. The measured value is the total used heap space of the JVM, after 5 manually triggered garbage collections and 1 second sleep. This method is used to ensure that all temporary objects are collected. Note that both axes of the graphs use logarithmic scale (power 2).
 
-![Memory after transformation for Client-Server scenario](../images/performance/clientserver-m2m-memory.png)
+![Memory after transformation for Client-Server scenario](images/performance/clientserver-m2m-memory.png)
 
 ###### _Figure 4. Memory after transformation for Client-Server scenario_
 
@@ -171,7 +171,7 @@ We have measured the performance of the code generation for the deployment model
 
 The total size of the source code for the different scales are visualized in [[Figure 5|Performance-evaluation#figure-5-code-size-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2) and the number of characters is shown in thousands.
 
-![Code size for Client-Server scenario](../images/performance/clientserver-m2t-codesize.png)
+![Code size for Client-Server scenario](images/performance/clientserver-m2t-codesize.png)
  
 ###### _Figure 5. Code size for Client-Server scenario_
 
@@ -181,7 +181,7 @@ The graph shows that the size of the generated code also increases linearly, sim
 
 The runtime of the code generation for the different model scales is shown in [[Figure 6|Performance-evaluation#figure-6-code-generation-runtime-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2).
 
-![Code generation runtime for Client-Server scenario](../images/performance/clientserver-m2t-time.png)
+![Code generation runtime for Client-Server scenario](images/performance/clientserver-m2t-time.png)
 
 ###### _Figure 6. Code generation runtime for Client-Server scenario_
 
@@ -191,7 +191,7 @@ Since there is only one implementation, there is no real comparison to make yet.
 
 The steady-state memory usage after the execution of the code generation is shown in [[Figure 7|Performance-evaluation#figure-7-memory-after-code-generation-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2).
 
-![Memory after code generation for Client-Server scenario](../images/performance/clientserver-m2t-memory.png)
+![Memory after code generation for Client-Server scenario](images/performance/clientserver-m2t-memory.png)
 
 ###### _Figure 7. Memory after code generation for Client-Server scenario_
 
