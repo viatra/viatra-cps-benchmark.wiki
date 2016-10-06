@@ -9,7 +9,7 @@
 
 #### M2T transformation:
 * Go to [[evaluation|Performance-evaluation#m2t-transformation-performance]] section
-* Raw results [CodeGenerator_ClientServer.xlsx](../blob/master/tests/com.incquerylabs.examples.cps.performance.tests/results/archive/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/CodeGenerator_PublishSubscribe.xlsx)
+* Raw results [CodeGenerator_ClientServer.xlsx](../blob/master/tests/com.incquerylabs.examples.cps.performance.tests/results/archive/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../blob/master/tests/com.incquerylabs.examples.cps.performance.tests/results/archive/CodeGenerator_PublishSubscribe.xlsx)
 
 ##### You can also find the results in CSV format [here](../blob/master/tests/com.incquerylabs.examples.cps.performance.tests/results/archive/).
 
