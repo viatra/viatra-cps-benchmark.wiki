@@ -117,7 +117,7 @@ The results from the Client-Server scenario with 5 M2M transformation alternativ
 
 The total size of the models for the different scales are visualized in [[Figure 1|Performance-evaluation#figure-1-model-size-for-client-server-scenario]]. The number of objects and references are measured after the execution of the transformation and include all three models (CPS, deployment and traceability). Note that both axes of the graph use logarithmic scale (power 2).
 
-![Model size for Client-Server scenario](../images/performance/clientserver-m2m-modelsize.png)
+![Model size for Client-Server scenario](images/performance/clientserver-m2m-modelsize.png)
 
 ###### _Figure 1. Model size for Client-Server scenario_
 
