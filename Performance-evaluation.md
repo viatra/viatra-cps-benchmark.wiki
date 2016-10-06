@@ -5,7 +5,7 @@
 
 #### M2M transformations
 * Go to [[evaluation|Performance-evaluation#m2m-transformation-performance]] section
-* Raw results: [XForm_CS_PS_Performance.xlsx](../blob/master/tests/org.incquerylabs.examples.cps.performance.tests/results/archive/XForm_CS_PS_Performance.xlsx)
+* Raw results: [XForm_CS_PS_Performance.xlsx](../blob/master/tests/com.incquerylabs.examples.cps.performance.tests/results/archive/XForm_CS_PS_Performance.xlsx)
 
 #### M2T transformation:
 * Go to [[evaluation|Performance-evaluation#m2t-transformation-performance]] section
