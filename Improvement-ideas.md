@@ -13,6 +13,8 @@
 
 ## Benchmark results repository structure
 
+Location e.g. github.com/viatra/viatra-cps-benchmark-results
+
 Files are in _italic_, folders in regular case.
 
   * _ReadMe.md_: Link to config index files and general information on repository
