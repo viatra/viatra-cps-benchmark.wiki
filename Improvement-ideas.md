@@ -8,6 +8,7 @@
   * it may be that R (ggplot) or Python ( https://matplotlib.org/ ) is still better choice
 * Make industrial query benchmark output benchmark results in MONDO-SAM format (no need to use the benchmark engine itself)
 * Consider adding a separate data preprocessing before plot generation (to make it easier to browse numeric results as well for quick comparisons)
+* Model statistics should be stored in results (currently it is only partially visible in the logs)
 
 ## Benchmark results repository structure
 
