@@ -9,6 +9,7 @@
 * Make industrial query benchmark output benchmark results in MONDO-SAM format (no need to use the benchmark engine itself)
 * Consider adding a separate data preprocessing before plot generation (to make it easier to browse numeric results as well for quick comparisons)
 * Model statistics should be stored in results (currently it is only partially visible in the logs)
+* Write Jenkins plugin for displaying/generating Trend diagrams (similarly to build time in https://build.incquerylabs.com/jenkins/job/viatra-cps-benchmark/buildTimeTrend )
 
 ## Benchmark results repository structure
 
