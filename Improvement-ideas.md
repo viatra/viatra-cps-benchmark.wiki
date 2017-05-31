@@ -20,6 +20,9 @@ Files are in _italic_, folders in regular case.
     * 201704251200-build67
     * 201705051600-build91
     * `<date>-build<build-number>` (or other unique identification)
-      * `result files` without diagrams (or maybe only PDF, if vector graphic)
+      * `result files` without diagrams (or maybe only PDF, if vector graphic), including logs, separate JSON files, combined JSON and CSV
     * trend-20170505-dred-performance-optimization
     * `trend-<date>-<id>`
+      * Store derived results from trend reports (comparison of different runs)
+
+It would be nice to use Github Pages for browsing the results, but that can wait.
