@@ -1,12 +1,13 @@
 * Benchmark results should be pushed to a Git repository from CI job
-* Add diagram for Generation time
-* Diagrams should use common scaling (10^0, 10^2, ...) to make results comparable between runs
-* Use Java code to process raw results
+* Add plot for Generation time (since it uses VIATRA Queries and had a huge regression after DRed merge)
+* Plots should use common scaling (10^0, 10^2, ...) to make results comparable between runs ( https://github.com/FTSRG/mondo-sam/blob/0.1-maintenance/reporting/shiny/plots/PlotContainer.R#L217-L226 )
+* Use Java code to process raw results (e.g. with https://github.com/eclipse/january )
 * Maybe use some Java based tool for generating diagrams
   * http://www.jfree.org/jfreechart/ seems to be the only option
   * see also: https://stackoverflow.com/questions/265777/what-is-the-best-open-source-java-charting-library-other-than-jfreechart
   * it may be that R (ggplot) or Python ( https://matplotlib.org/ ) is still better choice
 * Make industrial query benchmark output benchmark results in MONDO-SAM format (no need to use the benchmark engine itself)
+* Consider adding a separate data preprocessing before plot generation (to make it easier to browse numeric results as well for quick comparisons)
 
 ## Benchmark results repository structure
 
