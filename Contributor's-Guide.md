@@ -1,9 +1,9 @@
 
 
-![Product page](images/oomph-product.png)
+![Product page](images/setup/oomph-product.png)
 
 
-![Projects page](images/oomph-projects.png)
+![Projects page](images/setup/oomph-projects.png)
 
 
-![Variable page](images/oomph-variables.png)
+![Variable page](images/setup/oomph-variables.png)
